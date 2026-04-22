@@ -1,0 +1,13 @@
+export const Session = {
+  cookieName: "csa_session",
+  maxAgeMs: 30 * 24 * 60 * 60 * 1000,
+} as const;
+
+export const ErrorMessages = {
+  unauthenticated: "请先登录",
+  insufficientRole: "权限不足",
+} as const;
+
+export const Paths = {
+  login: "/login",
+} as const;
